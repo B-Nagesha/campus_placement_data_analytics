@@ -1,0 +1,8 @@
+Flask
+Flask-Cors
+python-dotenv
+mysql-connector-python
+pandas
+numpy
+scikit-learn
+joblib
